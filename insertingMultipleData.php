@@ -30,20 +30,4 @@ $sql = "insert into student (name,email) values
     echo "Error " ."<br>". mysqli_error($conn);
  }
  mysqli_close($conn);
-// $sql = "insert into student (name,email) values ('Nabin', 'subedi')";
-// echo "<br>";
-// echo $sql;
-// $result = mysqli_query($conn, $sql);
-// if($result){
-//     echo "<br>";
-//     echo "Record inserted successfylly ";
-// }
-
-// $sql = "delete from student where id = '9'";
-// $result = mysqli_query($conn, $sql);
-// if($result){
-//     echo "<br>";
-//     echo "Record deleted successfully";
-// }
-//  student
 ?>
